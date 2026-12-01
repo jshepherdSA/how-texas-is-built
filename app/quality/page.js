@@ -38,6 +38,7 @@ export default function QualityPage() {
 
         <p>For Texans, the questions are personal: Will my commute get longer? Can my family afford to live here? Are our schools and public services keeping up? Will our community remain a place we love?</p>
         <p>As Texas continues to add population and businesses, demand increases for housing, transportation, schools, healthcare and water infrastructure. Meeting those needs and improving the quality of life for every Texan requires investment in the systems communities depend on and the materials needed to build them.</p>
+        <p>It&apos;s easy to forget how much material goes into the places Texans live, learn, heal, and gather. The average home takes 400 tons of aggregates. One mile of six-lane highway takes 15,000 cubic yards of concrete. A modern hospital takes 30,000. A high school football stadium takes 100,000. Even day to day, the average American uses the equivalent of 50 to 60 pounds of aggregates.</p>
 
         <div style={{ clear: 'both' }} />
         <h2>The roads you drive. The schools your kids attend. The place you call home.</h2>
@@ -46,7 +47,6 @@ export default function QualityPage() {
         <div style={{ clear: 'both' }} />
         <h2>The building blocks behind everyday Texas</h2>
         <BuildingBlocksStats accentColor={ACCENT} />
-        <p>It&apos;s easy to forget how much material goes into the places Texans live, learn, heal, and gather. The average home takes 400 tons of aggregates. One mile of six-lane highway takes 15,000 cubic yards of concrete. A modern hospital takes 30,000. A high school football stadium takes 100,000. Even day to day, the average American uses the equivalent of 50 to 60 pounds of aggregates.</p>
 
         <div style={{ clear: 'both' }} />
         <h2>The benefits Texans feel every day</h2>
