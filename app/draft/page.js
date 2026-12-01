@@ -22,7 +22,7 @@ const HERO_ACCENT = '#BF0A30';
 export default function DraftPage() {
   return (
     <div className="page--accent" style={{ '--accent': ACCENT, '--hero-accent': HERO_ACCENT }}>
-      <header className="page-hero page-hero--tall page-hero--soft-overlay" style={{ '--hero-img': 'url(/images/083961983-capital-building-austin-texas-.jpeg)' }}>
+      <header className="page-hero page-hero--tall page-hero--soft-overlay" style={{ '--hero-img': 'url(/images/stock/103219079-pennybacker-bridge-austin-texa.jpeg)' }}>
         <div className="page-hero-bg"></div>
         <div className="page-hero-overlay"></div>
         <div className="page-hero-inner">
@@ -36,8 +36,6 @@ export default function DraftPage() {
       </header>
 
       <article className="article article-body reveal">
-        <Link href="/" className="article-back">← Back to home</Link>
-        <p className="article-kicker">Why It Matters</p>
         <p className="article-lead">Texas is growing. Let&rsquo;s build a better everyday life.</p>
 
         <p>For Texans, the questions are personal: Will my commute get longer? Can my family afford to live here? Are our schools and public services keeping up? Will our community remain a place we love?</p>
@@ -59,7 +57,8 @@ export default function DraftPage() {
         <p>Clean water depends on it too. Treatment plants, reservoirs, drainage systems, and pipelines deliver safe drinking water and protect communities from flooding, day in and day out. Growing communities need new schools, expanded campuses, and athletic facilities &mdash; modern learning environments that help prepare the next generation for success. And the quality of that infrastructure decides where businesses put down roots: good roads, utilities, and transportation access attract employers, create jobs, and help Texas communities compete for investment.</p>
         <p>It shows up in the places people gather, too &mdash; parks, trails, sidewalks, sports complexes, and public plazas that make communities healthier and more connected, where families can spend time together. And it stretches every public dollar. Local construction materials lower transportation costs and deliver projects more efficiently, freeing up budget for roads, schools, and public safety.</p>
 
-        <h3>More value for public dollars</h3>
+        <div style={{ clear: 'both' }} />
+        <h2>More value for public dollars</h2>
         <p>Locally sourced construction materials help reduce transportation costs and support efficient project delivery, helping communities make the most of infrastructure investments.</p>
         <p>A dependable local supply of aggregates and concrete helps communities invest in essential infrastructure while keeping costs in check. The purpose is not simply to accommodate more growth. It is to help communities respond to change without losing sight of affordability and quality of life.</p>
 

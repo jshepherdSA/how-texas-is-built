@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import EconomicImpactStats from '@/components/graphics/EconomicImpactStats';
 import JobsAndCareers from '@/components/graphics/JobsAndCareers';
 import CareersGrid from '@/components/graphics/CareersGrid';
@@ -34,8 +33,6 @@ export default function EconomicPage() {
       </header>
 
       <article className="article article-body reveal">
-        <Link href="/" className="article-back">← Back to home</Link>
-        <p className="article-kicker">Jobs &amp; Economic Impact</p>
         <p className="article-lead">Aggregates and concrete are more than construction materials. They&apos;re a $10-billion engine underpinning the Texas economy.</p>
 
         <EconomicImpactStats accentColor={ACCENT} />

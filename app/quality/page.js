@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import CommunityBenefits from '@/components/graphics/CommunityBenefits';
 
 export const metadata = {
@@ -30,8 +29,6 @@ export default function QualityPage() {
       </header>
 
       <article className="article article-body reveal">
-        <Link href="/" className="article-back">← Back to home</Link>
-        <p className="article-kicker">Quality of Life</p>
         <p className="article-lead">Quality of life isn&apos;t an abstraction. It&apos;s the commute home, the hospital across town, the water from the tap. Aggregates and concrete make up all of it.</p>
 
         <p>From shorter commutes and safer roads to modern hospitals, affordable housing, and clean water, these materials help make everyday life in Texas possible &mdash; keeping communities connected, affordable, and ready for what&apos;s next.</p>

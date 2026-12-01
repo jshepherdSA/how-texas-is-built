@@ -37,8 +37,6 @@ export default function WhyPage() {
       </header>
 
       <article className="article article-body reveal">
-        <Link href="/" className="article-back">← Back to home</Link>
-        <p className="article-kicker">Why It Matters</p>
         <p className="article-lead">Texas grows faster than nearly any state in the nation. The materials that build it have to keep pace.</p>
 
         <p>Texas attracts more people, more businesses, and more investment than any other state. A favorable business climate keeps it coming &mdash; and that growth creates demand for housing, transportation, schools, hospitals, water systems, and energy infrastructure.</p>

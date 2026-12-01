@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import LocalSourcingFact from '@/components/graphics/LocalSourcingFact';
 
 export const metadata = {
@@ -30,8 +29,6 @@ export default function CommunityPage() {
       </header>
 
       <article className="article article-body reveal">
-        <Link href="/" className="article-back">← Back to home</Link>
-        <p className="article-kicker">Why Local Sourcing Matters</p>
         <p className="article-lead">Aggregates and concrete are among the only building materials that must be sourced close to where they&apos;re used. Distance is the whole story.</p>
 
         <LocalSourcingFact accentColor={ACCENT} />

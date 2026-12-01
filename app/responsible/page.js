@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import RegulationHero from '@/components/graphics/RegulationHero';
 import RegulationStats from '@/components/graphics/RegulationStats';
 import OnePagerDownload from '../components/OnePagerDownload';
@@ -32,9 +31,7 @@ export default function OperationsPage() {
       </header>
 
       <article className="article article-body reveal">
-        <Link href="/" className="article-back">← Back to home</Link>
         <RegulationHero accentColor={ACCENT} />
-        <p className="article-kicker">Why It Matters</p>
         <p className="article-lead">Texans depend on clean air, clean water, and healthy communities. So do the operations that build Texas.</p>
         <p>That&apos;s why aggregate and concrete operations are designed to meet <strong>strict environmental standards</strong> while producing the materials that build the roads, homes, schools, hospitals, and infrastructure Texans rely on. Responsible operations and responsible growth aren&apos;t at odds. They&apos;re the same job.</p>
 
