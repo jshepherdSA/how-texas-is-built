@@ -15,16 +15,16 @@ import HeroVideo from './components/HeroVideo';
 ------------------------------------------------------------------- */
 const STEPS = [
   {
-    num: 1,
-    name: 'Texas Is Growing',
-    subhead: 'Building the Texas Miracle',
-    route: '/fueling-growth',
-    icon: '/images/icons/state_red.png',
-    img: '/images/home/H-%20texas%20is%20growing.jpg',
+    num: 5,
+    name: 'Quality of Life',
+    subhead: 'Supporting Growth Starts with Infrastructure',
+    route: '/quality',
+    icon: '/images/icons/star_red.png',
+    img: '/images/home/H-%20quality%20of%20life.jpg',
     points: [
-      { title: 'The Texas Miracle', text: 'A high quality of life - supported by a strong job market, favorable business and tax environment, and regional diversity - has led to the highest population growth rate in the nation.' },
-      { title: 'What it Takes', text: 'Texas already produces more aggregates, concrete, and cement than any other state in the nation. We will need to produce even more every year to keep up with the demands of developing communities.' },
-      { title: 'Benefitting the Communities', text: 'A strong local supply of materials is essential to keeping Texas affordable. Providing materials close to the areas they serve reduces traffic and keeps the positive economic impact local.' },
+      { title: 'Making the Texas Miracle Possible', text: 'Businesses often choose locations based on infrastructure quality. Strong infrastructure helps communities compete for investment, which fuels the Texas Miracle.' },
+      { title: 'Affordability', text: 'When materials are locally accessible, transportation becomes affordable allowing communities to stretch public dollars further while delivering on infrastructure projects in a timely and efficient manner.' },
+      { title: 'It’s As Simple As Your Commute', text: 'Reliable roads, bridges, and transportation infrastructure help reduce congestion, improve traffic flow, and connect Texans to jobs, schools, healthcare, and recreation.' },
     ],
   },
   {
@@ -71,22 +71,9 @@ const STEPS = [
       { title: 'How Does It Affect Me?', text: 'The speed and affordability of both infrastructure and real estate projects is critical to the quality of life of Texans into the future.' },
     ],
   },
-  {
-    num: 5,
-    name: 'Quality of Life',
-    subhead: 'Supporting Growth Starts with Infrastructure',
-    route: '/quality',
-    icon: '/images/icons/star_red.png',
-    img: '/images/home/H-%20quality%20of%20life.jpg',
-    points: [
-      { title: 'Making the Texas Miracle Possible', text: 'Businesses often choose locations based on infrastructure quality. Strong infrastructure helps communities compete for investment, which fuels the Texas Miracle.' },
-      { title: 'Affordability', text: 'When materials are locally accessible, transportation becomes affordable allowing communities to stretch public dollars further while delivering on infrastructure projects in a timely and efficient manner.' },
-      { title: 'It’s As Simple As Your Commute', text: 'Reliable roads, bridges, and transportation infrastructure help reduce congestion, improve traffic flow, and connect Texans to jobs, schools, healthcare, and recreation.' },
-    ],
-  },
 ];
 
-// Step identity accent — the brand red across all five steps (the former
+// Step identity accent — the brand red across all steps (the former
 // per-step rainbow coding was removed). Colors the step numbers, titles, stats,
 // and the left scroll indicator; structural elements (the section top border and
 // tiles) keep the brand navy via --step-color.
@@ -95,20 +82,12 @@ const STEP_ACCENT = '#BF0A30';
 // One stat callout per section. Never boxed; the number sits inline in Bebas Neue
 // accent color. Position within each section is handled by where this is slotted
 // into the markup below (and CSS order on mobile).
-//   · Step 1 — large "400 tons" feature number on its own line above the sentence.
 //   · Step 2 — 2×2 grid of figures.
 //   · Step 3 — stat removed (transportation footnote deleted per brief).
 //   · Step 4 — no stat callout (water-recycled donut removed).
 //   · Step 5 — replaced by the full-width yellow fact tile, rendered below the tiles.
 function renderStat(num) {
   switch (num) {
-    case 1:
-      return (
-        <p className="step-stat step-stat--feature step-2col-fact">
-          <span className="step-stat-bignum">400 tons</span>
-          <span className="step-stat-caption">of aggregates go into building the average home</span>
-        </p>
-      );
     case 2:
       return (
         <div className="step-stat step-stat--grid">
@@ -144,12 +123,12 @@ export default function HomePage() {
           <h1 className="hero-title">How <span className="tx">Texas</span><br />Is <span className="built">Built</span></h1>
           <p className="hero-sub">Modern Texas is built on the materials that connect communities, support growth, and strengthen our quality of life.</p>
           <div className="hero-actions">
-            <Link href="/fueling-growth" className="btn-primary">Learn More</Link>
+            <Link href="/quality" className="btn-primary">Learn More</Link>
             <Link href="/take-action" className="btn-outline">Take Action</Link>
           </div>
         </div>
 
-        {/* CHANGE 1 — journey overlay: five equal-height step buttons in a responsive
+        {/* CHANGE 1 — journey overlay: four equal-height step buttons in a responsive
             grid. Arrows showing the left-to-right flow render in the grid gaps via CSS
             (.hero-journey-btn::after), so every box is the same height regardless of
             how many lines its name wraps to. */}
@@ -162,7 +141,7 @@ export default function HomePage() {
         </nav>
       </section>
 
-      {/* Intro video — sits between the hero and the first step (Texas Is Growing).
+      {/* Intro video — sits between the hero and the first step (Quality of Life).
           Two columns: copy + CTA on the left, the click-to-play video on the right.
           preload="metadata" keeps the page light (the 70MB file only downloads when
           a visitor presses play). */}
@@ -192,10 +171,10 @@ export default function HomePage() {
           Shows each step's full title, colored with its accent when active. */}
       <StepIndicator steps={STEPS.map((s) => ({ name: s.name, color: STEP_ACCENT }))} />
 
-      {/* Five journey step components — same room, rearranged per section: image
+      {/* Four journey step components — same room, rearranged per section: image
           side, tile orientation, and one stat callout vary by data-step. */}
       {STEPS.map((step, i) => {
-        const pos = i + 1; // position in the journey (drives the displayed 01–05)
+        const pos = i + 1; // position in the journey (drives the displayed 01–04)
         const gray = pos % 2 === 0; // alternating bg (both render white today)
         const stepNum = String(pos).padStart(2, '0');
         const stat = renderStat(step.num);
@@ -238,21 +217,6 @@ export default function HomePage() {
                       <span className="step-num">{stepNum}</span>
                       <h2 className="step-name"><Link href={step.route} className="step-name-link">{step.name}</Link></h2>
                       <p className="step-subhead">{step.subhead}</p>
-                    </div>
-                    <div className="step-2col-img">
-                      <img className="step-hero-img" src={step.img} alt={step.name} />
-                    </div>
-                  </>
-                ) : step.num === 1 ? (
-                  /* Texas is Growing: heading + "400 tons" box form a text column
-                     (space-between → box pinned to the bottom) beside the image. */
-                  <>
-                    <div className="step-2col-text">
-                      <img className="step-icon" src={step.icon} alt="" aria-hidden="true" />
-                      <span className="step-num">{stepNum}</span>
-                      <h2 className="step-name"><Link href={step.route} className="step-name-link">{step.name}</Link></h2>
-                      <p className="step-subhead">{step.subhead}</p>
-                      {stat /* "400 tons" feature box */}
                     </div>
                     <div className="step-2col-img">
                       <img className="step-hero-img" src={step.img} alt={step.name} />

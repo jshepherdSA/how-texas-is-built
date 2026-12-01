@@ -18,14 +18,13 @@ export default function Footer() {
         </div>
         <div className="footer-col">
           <h5>Explore</h5>
-          <Link href="/fueling-growth">Fueling Texas&apos; Growth</Link>
+          <Link href="/quality">Quality of Life</Link>
           <Link href="/jobs">Jobs &amp; Economic Impact</Link>
           <Link href="/responsible">Responsible Operations</Link>
           <Link href="/local-sourcing">Why Local Sourcing Matters</Link>
         </div>
         <div className="footer-col">
           <h5>More</h5>
-          <Link href="/quality">Quality of Life</Link>
           <Link href="/insights">News &amp; Insights</Link>
           <Link href="/take-action">Sign Up for Updates</Link>
           <Link href="/">Home</Link>

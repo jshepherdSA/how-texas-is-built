@@ -7,11 +7,10 @@ import { useEffect, useState } from 'react';
 import SocialLinks from './SocialLinks';
 
 const LINKS = [
-  { href: '/fueling-growth', label: 'Texas is Growing' },
+  { href: '/quality', label: 'Quality of Life' },
   { href: '/jobs', label: 'Economic Impact' },
   { href: '/responsible', label: 'Responsible Operations' },
   { href: '/local-sourcing', label: 'Local Sourcing' },
-  { href: '/quality', label: 'Quality of Life' },
 ];
 
 // Items grouped under the red "Learn More" dropdown (desktop).
@@ -23,11 +22,10 @@ const LEARN_MORE_LINKS = [
 ];
 
 const MENU_LINKS = [
-  { href: '/fueling-growth', label: 'Texas is Growing' },
+  { href: '/quality', label: 'Quality of Life' },
   { href: '/jobs', label: 'Economic Impact' },
   { href: '/responsible', label: 'Responsible Operations' },
   { href: '/local-sourcing', label: 'Why Local Sourcing Matters' },
-  { href: '/quality', label: 'Quality of Life' },
   { href: '/how-its-made', label: "How It's Made" },
   { href: '/insights', label: 'News & Insights' },
   { href: '/contact', label: 'Contact' },

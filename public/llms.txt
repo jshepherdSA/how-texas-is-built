@@ -1,15 +1,14 @@
 # How Texas Is Built
 
-> How Texas Is Built is a public education campaign explaining how aggregates and concrete underpin the roads, homes, schools, hospitals, water systems, and infrastructure Texans rely on every day. The site is organized as a five-step journey — Texas is Growing, Economic Impact, Responsible Operations, Local Sourcing, and Quality of Life — following the materials from the state's rapid growth, through the industry's economic impact and environmental oversight, to local supply and the everyday benefits those materials make possible. It is written for Texas residents, policymakers, and media, and is an advocacy initiative of the Texas Aggregates & Concrete Association (TACA).
+> How Texas Is Built is a public education campaign explaining how aggregates and concrete underpin the roads, homes, schools, hospitals, water systems, and infrastructure Texans rely on every day. The site is organized as a four-step journey — Quality of Life, Economic Impact, Responsible Operations, and Local Sourcing — starting with the everyday benefits these materials make possible as Texas grows, then following the industry's economic impact, environmental oversight, and local supply. It is written for Texas residents, policymakers, and media, and is an advocacy initiative of the Texas Aggregates & Concrete Association (TACA).
 
 ## Core Pages
 
 - [Home](https://www.howtexasisbuilt.com/): Modern Texas is built on the materials that connect communities, support growth, and strengthen our quality of life.
-- [Texas is Growing](https://www.howtexasisbuilt.com/fueling-growth): Texas' favorable business climate continues to drive jobs, investment, and growth — and the materials that make that growth possible.
+- [Quality of Life](https://www.howtexasisbuilt.com/quality): The measure of progress is not just how much Texas grows. It is how well our communities serve the people who call them home.
 - [Economic Impact](https://www.howtexasisbuilt.com/jobs): A $10+ billion economic engine supporting more than 100,000 Texas jobs and enabling affordable infrastructure across the state.
 - [Responsible Operations](https://www.howtexasisbuilt.com/responsible): Responsible operations, strong communities, and a better Texas for generations to come.
 - [Local Sourcing](https://www.howtexasisbuilt.com/local-sourcing): Transportation can account for up to 70% of the delivered cost, which makes local access critical to affordability.
-- [Quality of Life](https://www.howtexasisbuilt.com/quality): Shorter commutes, safer roads, affordable homes, reliable water — the everyday benefits Texans rely on, supported by the materials that make them possible.
 
 ## Key Facts
 

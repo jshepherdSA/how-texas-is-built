@@ -937,12 +937,12 @@ footer{background:var(--night);padding:54px 5vw 36px}
 .hero-content{padding-bottom:120px}
 
 /* ── CHANGE 1: hero journey overlay (flush at hero bottom) ──
-   A 5-column grid so every step box stretches to the tallest box's height
+   A 4-column grid so every step box stretches to the tallest box's height
    (e.g. "Responsible Operations" wraps to two lines without breaking the row).
    Arrows between boxes render in the grid gaps as ::after pseudo-elements. */
 .hero-journey{
   position:absolute;left:0;right:0;bottom:0;z-index:4;
-  display:grid;grid-template-columns:repeat(5,1fr);align-items:stretch;
+  display:grid;grid-template-columns:repeat(4,1fr);align-items:stretch;
   gap:16px;
   background:linear-gradient(to top,rgba(10,16,32,.6) 0%,rgba(10,16,32,0) 100%);
   padding:24px 5vw 22px;
@@ -1250,22 +1250,16 @@ footer{background:var(--night);padding:54px 5vw 36px}
   .step-tiles{flex-direction:column}
   .step-tile{flex-basis:100%}
 }
-/* tablet: 3 boxes per row with the last two centered in their row; arrows hidden.
-   Uses a 6-track grid + span 2 so boxes 4 & 5 can be offset to the center. */
+/* tablet: 2×2 grid of boxes; arrows hidden. */
 @media(max-width:1024px){
-  .hero-journey{grid-template-columns:repeat(6,1fr);gap:10px;padding:16px 5vw}
-  .hero-journey-btn{grid-column:span 2}
-  .hero-journey-btn:nth-child(4){grid-column:2 / span 2}
-  .hero-journey-btn:nth-child(5){grid-column:4 / span 2}
+  .hero-journey{grid-template-columns:repeat(2,1fr);gap:10px;padding:16px 5vw}
   .hero-journey-btn:not(:last-child)::after{display:none}
   .hero-content{padding-bottom:190px}
 }
 /* mobile: single column, full-width boxes stacked */
 @media(max-width:640px){
   .hero-journey{grid-template-columns:1fr}
-  .hero-journey-btn,
-  .hero-journey-btn:nth-child(4),
-  .hero-journey-btn:nth-child(5){grid-column:1 / -1}
+  .hero-journey-btn{grid-column:1 / -1}
   .hero-content{padding-bottom:380px}
 }
 

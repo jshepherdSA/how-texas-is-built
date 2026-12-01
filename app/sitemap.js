@@ -4,7 +4,6 @@ const BASE = 'https://www.howtexasisbuilt.com';
 
 const ROUTES = [
   { path: '/', priority: 1.0, changeFrequency: 'weekly' },
-  { path: '/fueling-growth', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/jobs', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/responsible', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/local-sourcing', priority: 0.8, changeFrequency: 'monthly' },
