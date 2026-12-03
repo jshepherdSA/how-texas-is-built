@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import BuildingBlocksStats from '@/components/graphics/BuildingBlocksStats';
 import CommunityBenefits from '@/components/graphics/CommunityBenefits';
+import OnePagerDownload from '../components/OnePagerDownload';
 
 // Quality of Life — combines the former "Texas Is Growing" (/fueling-growth)
 // and "Quality of Life" pages, from the 26-12-01 TACA "Quality of Life Revised
@@ -65,6 +66,9 @@ export default function QualityPage() {
         <p>The conversation about Texas&rsquo; future should start with the people who live here and what they need to live well.</p>
         <p>Stay informed about the materials, infrastructure and decisions that shape your community.</p>
         <p><Link href="/take-action" className="btn-primary">Stay Informed</Link></p>
+
+        <div style={{ clear: 'both' }} />
+        <OnePagerDownload href="/one-pagers/quality-of-life-comes-first.pdf" label="Download the Quality of Life Comes First one-pager" />
       </article>
     </div>
   );
